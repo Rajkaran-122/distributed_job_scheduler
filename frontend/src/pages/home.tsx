@@ -1,6 +1,7 @@
 import * as React from 'react';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
+import { SiteFooter } from '@/components/layout/site-footer';
 import {
   ArrowRight,
   Clock,
@@ -579,31 +580,7 @@ export default function HomePage() {
       </section>
 
       {/* ================= 8. FOOTER ================= */}
-      <footer className="border-t border-white/10 py-8 bg-[#080A0F]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <div className="flex items-center gap-2">
-            <SchedulerLogo size="sm" withPulse={false} />
-            <span className="font-display font-medium text-white">Distributed Job Scheduler</span>
-            <span>· Control Plane v1.0.0</span>
-          </div>
-          <div className="flex items-center gap-6">
-            <a
-              href="https://github.com/Rajkaran-122/distributed_job_scheduler"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-white transition-colors flex items-center gap-1"
-            >
-              GitHub Repository <ExternalLink className="h-3 w-3" />
-            </a>
-            <Link to="/architecture" className="text-blue-400 hover:text-blue-300 transition-colors font-medium">
-              Architecture Spec (Full Page)
-            </Link>
-            <Link to="/login" className="hover:text-white transition-colors">
-              Control Plane Access
-            </Link>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter variant="home" />
     </div>
   );
 }
