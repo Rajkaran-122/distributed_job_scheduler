@@ -1,8 +1,10 @@
 # Distributed Job Scheduler
 
-A production-grade distributed job scheduling platform built with Spring Boot 3, Java 21, PostgreSQL, Redis, React 18, TypeScript, Nginx, Prometheus, and Grafana.
+A distributed job scheduling platform built with Spring Boot 3, Java 21, PostgreSQL, Redis, React 18, TypeScript, Nginx, Prometheus, and Grafana.
 
 The platform provides durable job scheduling, atomic distributed claiming, Redis-backed dispatch, worker lease recovery, retry policies with jitter, dead-letter handling, multi-tenant RBAC, API keys, notifications, AI insights, REST APIs, WebSockets, and operational monitoring.
+
+**Demo:** [Web dashboard](https://distributedjobscheduler.vercel.app/) · [Architecture](#architecture) · [Local setup](#running-locally) · [Testing](#testing)
 
 ## Table of Contents
 
